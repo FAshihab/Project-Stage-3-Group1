@@ -1,0 +1,6 @@
+Acquisition,Exact Match,Different Pixels,Mask IoU,Mask Dice
+EMSR207_01MIRANDADOCORVO_02GRADING_MAP_v2_vector_pred.tiff,True,0,1.0,1.0
+EMSR207_02LOUSA_02GRADING_MAP_v2_vector_pred.tiff,True,0,1.0,1.0
+EMSR207_04AVELAR_02GRADING_MAP_v2_vector_pred.tiff,True,0,1.0,1.0
+EMSR207_05PEDROGAOGRANDE_02GRADING_MAP_v2_vector_pred.tiff,True,0,1.0,1.0
+EMSR207_06MADEIRA_02GRADING_MAP_v2_vector_pred.tiff,True,0,1.0,1.0
